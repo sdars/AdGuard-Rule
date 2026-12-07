@@ -1,4 +1,4 @@
-# Update time: 2026-12-07 04:19:20
+# Update time: 2026-12-07 15:46:53
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -4362,6 +4362,7 @@
 0.0.0.0 cdn.adinall.com
 0.0.0.0 api-metrics-e2e.nonprod.flurry.com
 0.0.0.0 c3.gostats.cn
+0.0.0.0 ad.auditude.com
 0.0.0.0 www.qchannel01.cn
 0.0.0.0 media.tianjimedia.com
 0.0.0.0 rcv.union-wifi.com
@@ -7127,7 +7128,6 @@
 0.0.0.0 a-cn.duoyi.com
 0.0.0.0 ssdk.adkmob.com
 0.0.0.0 s.17173cdn.com
-0.0.0.0 ads2.contentabc.com
 0.0.0.0 www.jiq336.com
 0.0.0.0 qianclick.baidu.com
 0.0.0.0 xn--wxtr9fwyxk9c.top
@@ -8042,6 +8042,7 @@
 0.0.0.0 www.tj-cmys.com
 0.0.0.0 conv.youdao.com
 0.0.0.0 bce.baidu.com
+0.0.0.0 ad.3dnews.ru
 0.0.0.0 dap.pagechoice.net
 0.0.0.0 tejia.taobao.com
 0.0.0.0 t1.jzkapp.com
@@ -8678,7 +8679,6 @@
 0.0.0.0 debug.mssp.adunite.com
 0.0.0.0 offline-adv.oray.com
 0.0.0.0 temai.m.taobao.com
-0.0.0.0 an.yandex.ru
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 p.lu.sogou.com
 0.0.0.0 stats.cn.ronghub.com
@@ -10950,7 +10950,6 @@
 0.0.0.0 vc-login.com
 0.0.0.0 ehg-pacifictheatres.hitbox.com
 0.0.0.0 bannersnack.fr
-0.0.0.0 ad.auditude.com
 0.0.0.0 ad.dk.doubleclick.net
 0.0.0.0 tearbelt.com
 0.0.0.0 impch.tradedoubler.com
@@ -13663,6 +13662,7 @@
 0.0.0.0 www.clickspring.net	#used by a spyware product called PurityScan
 0.0.0.0 www.homewares.org
 0.0.0.0 tracker.mattel.com
+0.0.0.0 ads2.contentabc.com
 0.0.0.0 dailynewstonight.com
 0.0.0.0 newlovez3.co
 0.0.0.0 www.obesitycheck.com
@@ -15141,6 +15141,7 @@
 0.0.0.0 benefitsorganic.com
 0.0.0.0 ad.prv.pl
 0.0.0.0 ccieurope.fr
+0.0.0.0 an.yandex.ru
 0.0.0.0 ad.fr.doubleclick.net
 0.0.0.0 office.officenet.co.kr
 0.0.0.0 media7.popmarker.com
@@ -20917,7 +20918,6 @@
 0.0.0.0 bridgemanstt.com
 0.0.0.0 amoxicillin.ourtablets.com
 0.0.0.0 nt.new-cars.com.es
-0.0.0.0 ad.3dnews.ru
 0.0.0.0 r7.romeflirt.com
 0.0.0.0 fondprof.oewabox.at
 0.0.0.0 x-images.com
@@ -29038,6 +29038,7 @@
 127.0.0.1 buyu9966.com
 127.0.0.1 uds24.com
 127.0.0.1 www.3152018.com
+127.0.0.1 0oaqgsk54hm5.com
 127.0.0.1 buyu9923.com
 127.0.0.1 redpaper-10006092.cos.myqcloud.com
 127.0.0.1 www.yueba423.com
@@ -30887,6 +30888,7 @@
 127.0.0.1 files.jb51.net
 127.0.0.1 www.495495.com
 127.0.0.1 haixiutv.com
+127.0.0.1 star.86uk.com
 127.0.0.1 fans.91p20.space
 127.0.0.1 www.pj39330.com
 127.0.0.1 dl.2345.com
@@ -38172,6 +38174,7 @@
 0.0.0.0 www.thursdayboots-polska.com
 0.0.0.0 www.toquenaro.org
 0.0.0.0 nexalvoria.site
+0.0.0.0 www.vinted.pl-912831737123664272111111.sbs
 0.0.0.0 www.zinvault.space
 0.0.0.0 www.truly9-error63.cfd
 0.0.0.0 theannoyingsite.com
@@ -38713,6 +38716,7 @@
 0.0.0.0 logv1.xiti.com
 0.0.0.0 cdn.tsyndicate.com
 0.0.0.0 dailyhousetips.com
+0.0.0.0 ad.hk.doubleclick.net
 0.0.0.0 dimeprice.com # "spam bugs"
 0.0.0.0 www.pl-payu-paczka.bond
 0.0.0.0 9hapsx.scarpedatennis.com
@@ -83743,6 +83747,7 @@
 0.0.0.0 www.aldi.qerstore.shop
 0.0.0.0 nordwealthvik-sg.com
 0.0.0.0 www.olx.oferta029342049223.cfd
+0.0.0.0 xanadu-curragh.shop
 0.0.0.0 www.marketique-gpt.com
 0.0.0.0 vinted.dk-oplacenie726729.cyou
 0.0.0.0 www.dnlastv.autos
@@ -86174,7 +86179,6 @@
 0.0.0.0 www.cimeessorange.store
 0.0.0.0 navegg.com
 0.0.0.0 www.evil69.com
-0.0.0.0 marenhaus.com
 0.0.0.0 btn.clickability.com
 0.0.0.0 allstate.122.2o7.net
 0.0.0.0 winscholarship.com
@@ -94503,7 +94507,6 @@
 0.0.0.0 turbo-guacamole-dpb52cl90u4w.edgeone.dev
 0.0.0.0 wrostum.com
 0.0.0.0 stportal.eclick.vn
-0.0.0.0 inatv.pl
 0.0.0.0 www.truly6-voluptatum97.cfd
 0.0.0.0 block-apple.com
 0.0.0.0 www.quietlantyrno.top
