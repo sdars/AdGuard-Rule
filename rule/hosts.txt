@@ -1,4 +1,4 @@
-# Update time: 2026-12-07 15:46:53
+# Update time: 2026-12-08 09:47:40
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -3942,6 +3942,7 @@
 0.0.0.0 s.vaedan.top
 0.0.0.0 sit.pagechoice.net
 0.0.0.0 toruk.tanx.com
+0.0.0.0 adserver.yahoo.com
 0.0.0.0 bdlm.120askimages.com
 0.0.0.0 ad.player.baidu.com
 0.0.0.0 www.9948000.com
@@ -7128,6 +7129,7 @@
 0.0.0.0 a-cn.duoyi.com
 0.0.0.0 ssdk.adkmob.com
 0.0.0.0 s.17173cdn.com
+0.0.0.0 ads2.contentabc.com
 0.0.0.0 www.jiq336.com
 0.0.0.0 qianclick.baidu.com
 0.0.0.0 xn--wxtr9fwyxk9c.top
@@ -7172,6 +7174,7 @@
 0.0.0.0 s89.cnzz.com
 0.0.0.0 m.emgwq.com
 0.0.0.0 secure-yt.imrworldwide.com
+0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 t.channeladvisor.com
 0.0.0.0 mp.sohu.com
 0.0.0.0 ads.feelingtouch.com
@@ -8679,6 +8682,7 @@
 0.0.0.0 debug.mssp.adunite.com
 0.0.0.0 offline-adv.oray.com
 0.0.0.0 temai.m.taobao.com
+0.0.0.0 an.yandex.ru
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 p.lu.sogou.com
 0.0.0.0 stats.cn.ronghub.com
@@ -13662,7 +13666,6 @@
 0.0.0.0 www.clickspring.net	#used by a spyware product called PurityScan
 0.0.0.0 www.homewares.org
 0.0.0.0 tracker.mattel.com
-0.0.0.0 ads2.contentabc.com
 0.0.0.0 dailynewstonight.com
 0.0.0.0 newlovez3.co
 0.0.0.0 www.obesitycheck.com
@@ -13717,7 +13720,6 @@
 0.0.0.0 www.russian-sex.com
 0.0.0.0 www.diperformancetransmissions.com
 0.0.0.0 www.gmads.net
-0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 click.maaxmarket.com
 0.0.0.0 ads.shovtvnet.com
 0.0.0.0 ads51.console.adtarget.com.tr
@@ -15141,7 +15143,6 @@
 0.0.0.0 benefitsorganic.com
 0.0.0.0 ad.prv.pl
 0.0.0.0 ccieurope.fr
-0.0.0.0 an.yandex.ru
 0.0.0.0 ad.fr.doubleclick.net
 0.0.0.0 office.officenet.co.kr
 0.0.0.0 media7.popmarker.com
@@ -16998,7 +16999,6 @@
 0.0.0.0 ads.adsrvmedia.com
 0.0.0.0 bestwatersystems.net
 0.0.0.0 rtb19.adscience.nl
-0.0.0.0 adserver.yahoo.com
 0.0.0.0 espub.fr
 0.0.0.0 games.superappbox.com
 0.0.0.0 www.wrestlewebnews.com
@@ -29038,7 +29038,6 @@
 127.0.0.1 buyu9966.com
 127.0.0.1 uds24.com
 127.0.0.1 www.3152018.com
-127.0.0.1 0oaqgsk54hm5.com
 127.0.0.1 buyu9923.com
 127.0.0.1 redpaper-10006092.cos.myqcloud.com
 127.0.0.1 www.yueba423.com
@@ -30888,7 +30887,6 @@
 127.0.0.1 files.jb51.net
 127.0.0.1 www.495495.com
 127.0.0.1 haixiutv.com
-127.0.0.1 star.86uk.com
 127.0.0.1 fans.91p20.space
 127.0.0.1 www.pj39330.com
 127.0.0.1 dl.2345.com
@@ -33208,6 +33206,7 @@
 0.0.0.0 www.cubocdegen.store
 0.0.0.0 www.infra.by
 0.0.0.0 logv144.xiti.com
+0.0.0.0 www.freemao.com
 0.0.0.0 tealium.hs.llnwd.net
 0.0.0.0 kaspersky-shop.ch
 0.0.0.0 xfnl-spspostit-online.preview-domain.com
@@ -33884,6 +33883,7 @@
 0.0.0.0 tracking.hyros.com
 0.0.0.0 xxxbullet.com
 0.0.0.0 vznosnatel.com
+0.0.0.0 7fb.ru
 0.0.0.0 getclicky.com
 0.0.0.0 rok-tuwima.pl
 0.0.0.0 www.cbcless.pro
@@ -35803,6 +35803,7 @@
 0.0.0.0 i-i.lt
 0.0.0.0 www.notinoeu.shop
 0.0.0.0 cdn.quantummetric.com
+0.0.0.0 www.rowanfundix.space
 0.0.0.0 mb9eo-nkrlx.ads.tremorhub.com
 0.0.0.0 i.po.st
 0.0.0.0 www.volatitan.live
@@ -36861,6 +36862,7 @@
 0.0.0.0 classicvacations.112.2o7.net
 0.0.0.0 pswindowsupdate.com
 0.0.0.0 www.oferta-8765287411.cfd
+0.0.0.0 pl535363839oferta.sbs
 0.0.0.0 portlandrunningde.com
 0.0.0.0 mysketchpad.com
 0.0.0.0 saxorutland.122.2o7.net
@@ -38156,6 +38158,7 @@
 0.0.0.0 fr.eu.criteo.net
 0.0.0.0 context.iris.tv
 0.0.0.0 onlyczat.pl
+0.0.0.0 www.financeprofitbot.biz
 0.0.0.0 www.carmine-galosh.shop
 0.0.0.0 compolice.com
 0.0.0.0 truly1-fugiat20.cfd
@@ -38218,6 +38221,7 @@
 0.0.0.0 mobylog.jp
 0.0.0.0 www.sennganloi.store
 0.0.0.0 www.esigndocxview.com
+0.0.0.0 www.ottosbisca.store
 0.0.0.0 protection.capolice.com
 0.0.0.0 tracker.fyber.com
 0.0.0.0 telediamon.help
@@ -40472,6 +40476,7 @@
 0.0.0.0 rossoad.com
 0.0.0.0 h4228l.bestresortsoffers.com
 0.0.0.0 www.kotvinpodilovna.store
+0.0.0.0 wbmall-stat.pages.dev
 0.0.0.0 www.3erwt24.pics
 0.0.0.0 coccodrillo-sale.com
 0.0.0.0 lukin.icu
@@ -40670,6 +40675,7 @@
 0.0.0.0 uads.cc
 0.0.0.0 cdn.dynamicyield.com
 0.0.0.0 www.finantics-engine.com
+0.0.0.0 www.ivocast.digital
 0.0.0.0 vinted.pl-oqloszsenie9184210623643.sbs
 0.0.0.0 c35.statcounter.com
 0.0.0.0 www.crakmedia.com
@@ -41404,6 +41410,7 @@
 0.0.0.0 songeplacange.store
 0.0.0.0 home-pldlh.lat
 0.0.0.0 www.gamboge-padding.shop
+0.0.0.0 xantoesist.store
 0.0.0.0 quisma.com
 0.0.0.0 olx.uppdw.sbs
 0.0.0.0 adv.pushtimize.com
@@ -43027,6 +43034,7 @@
 0.0.0.0 polar-wertane-official.com
 0.0.0.0 gumtreecapital-uk.com
 0.0.0.0 analytics.aweber.com
+0.0.0.0 criteo-sync.teads.tv
 0.0.0.0 smart-zakupy24h.shop
 0.0.0.0 retg.ambient-platform.com
 0.0.0.0 nestartistry.com
@@ -43036,6 +43044,7 @@
 0.0.0.0 www.contrspend.store
 0.0.0.0 crackmapexec.org
 0.0.0.0 walgrns.112.2o7.net
+0.0.0.0 pi-9588159.lat
 0.0.0.0 iandlw.sbs
 0.0.0.0 pl-xbox-series-x-oferta2224.sbs
 0.0.0.0 www.vinted.com-oferta3491293912.sbs
@@ -43618,6 +43627,7 @@
 0.0.0.0 www.barclaysghana.org
 0.0.0.0 rupepelokufofilo.info
 0.0.0.0 tintifusil.store
+0.0.0.0 dctrk.datedeskads.com
 0.0.0.0 deigcolti.store
 0.0.0.0 chi.outbrain.com
 0.0.0.0 pixel.newscred.com
@@ -44156,6 +44166,7 @@
 0.0.0.0 www.doradofondia.store
 0.0.0.0 pridesource.advertserve.com
 0.0.0.0 logs.ads.vungle.com
+0.0.0.0 zaho.pl
 0.0.0.0 www.pl-payu-paczka.biz.id
 0.0.0.0 dla-ciala.pl
 0.0.0.0 mipinuy.pro
@@ -47210,6 +47221,7 @@
 0.0.0.0 vitalfootball.uk.intellitxt.com
 0.0.0.0 www.slovaraix.pro
 0.0.0.0 images.3lift.com
+0.0.0.0 www.steadyyieldemont.com
 0.0.0.0 www.psorismax.pl
 0.0.0.0 www.63350.eu.cc
 0.0.0.0 ads.emqus.com
@@ -47730,6 +47742,7 @@
 0.0.0.0 viaatom.112.2o7.net
 0.0.0.0 hybrid.ru
 0.0.0.0 amateursexplace.com
+0.0.0.0 mzansiai-za.sbs
 0.0.0.0 www.tedieravve.store
 0.0.0.0 chomlkui.pl
 0.0.0.0 dyntraq.mtree.com
@@ -48708,6 +48721,7 @@
 0.0.0.0 serialowo.pl
 0.0.0.0 kalyndraxaaitradingplatform.biz
 0.0.0.0 www.biegovo.com.pl
+0.0.0.0 www.pi-oferta059301.top
 0.0.0.0 xxxflirting.com
 0.0.0.0 immerdispr.store
 0.0.0.0 www.tallidansi-ie.live
@@ -50671,6 +50685,7 @@
 0.0.0.0 kylvarix-pro.com
 0.0.0.0 aldi.claycove.cc
 0.0.0.0 grabfull.store
+0.0.0.0 www.wiadomosci-naszemiasto24.x9.eu
 0.0.0.0 chiara-scambianza.net
 0.0.0.0 deedidextr.store
 0.0.0.0 www.ultratrck.com
@@ -50893,6 +50908,7 @@
 0.0.0.0 analytics.viblo.asia
 0.0.0.0 www.fstzkvd.bond
 0.0.0.0 www.newrainews.top
+0.0.0.0 www.aldi.rosemallow.shop
 0.0.0.0 ssp-adx.ads.heytapmobi.com
 0.0.0.0 www.jvksaw.top
 0.0.0.0 www.omniknown.one
@@ -58049,6 +58065,7 @@
 0.0.0.0 stats.in.th
 0.0.0.0 ads.fastcomgroup.it
 0.0.0.0 www.cedarwillowmart.shop
+0.0.0.0 www.wtnrm0.sgmcleaning.com
 0.0.0.0 entertainment.msn.us.intellitxt.com
 0.0.0.0 notizunimu.store
 0.0.0.0 www.deichmansonlinero.shop
@@ -59320,6 +59337,7 @@
 0.0.0.0 www.maggicircu.store
 0.0.0.0 www.podzialowin.com.pl
 0.0.0.0 www.vinted.pl-jesienne-oferty-89713.sbs
+0.0.0.0 organicmediasolution.com
 0.0.0.0 smykpl.zalandopl.com
 0.0.0.0 www.bagsonsale.online
 0.0.0.0 vinted.pm-rozwozimy49612.cyou
@@ -63463,6 +63481,7 @@
 0.0.0.0 www.adyditdamisatiob.com
 0.0.0.0 prawdziwyrozwoj.pl
 0.0.0.0 stats.hc.score.dmp.zalo.me
+0.0.0.0 www.lustrdetal.lovable.app
 0.0.0.0 rd-direct.com
 0.0.0.0 www.garganolanterna.top
 0.0.0.0 www.liucuaiv.tigarshark.com
@@ -64427,6 +64446,7 @@
 0.0.0.0 albavalimbraza.com
 0.0.0.0 www.zooartbabypet-pl.shop
 0.0.0.0 guest-reserv-591047.com
+0.0.0.0 www.trakeycamp.pl
 0.0.0.0 oferta-33742115.cfd
 0.0.0.0 smetrics.etcanada.com
 0.0.0.0 us.mplis.gov.vn
@@ -66033,6 +66053,7 @@
 0.0.0.0 oxcash.com
 0.0.0.0 mobatory.com
 0.0.0.0 flintwillowmart.shop
+0.0.0.0 www.xcoiuiojgsj.shop
 0.0.0.0 www.my-traffic7.com
 0.0.0.0 sursipicac.store
 0.0.0.0 solidcraft.rest
@@ -68918,6 +68939,7 @@
 0.0.0.0 bowie-cdn.fathomdns.com
 0.0.0.0 animaltoplist.com
 0.0.0.0 media.netrefer.com
+0.0.0.0 www.eaovstr.bond
 0.0.0.0 www.ferroconiatura.store
 0.0.0.0 dsw44z5igdmmbo.com
 0.0.0.0 www.formvipham-beuciblr.aoxlieud.workers.dev
@@ -69745,6 +69767,7 @@
 0.0.0.0 contents.adingo.jp.eimg.jp
 0.0.0.0 www.olx.nr-0560654.sbs
 0.0.0.0 vinted.pl-xbox-series-x-1tb.cfd
+0.0.0.0 idecoideas.com
 0.0.0.0 www.oreadfustic.shop
 0.0.0.0 idg.blueconic.net
 0.0.0.0 static.adziff.com
@@ -72872,6 +72895,7 @@
 0.0.0.0 anz.rd.rakuten.co.jp
 0.0.0.0 ghb1.adtelligent.com
 0.0.0.0 protection.lbpolice.com
+0.0.0.0 bremico.digital
 0.0.0.0 www.perfumeria-vlory.pl
 0.0.0.0 rc.revolvermaps.com
 0.0.0.0 arqelvundio.shop
@@ -74982,6 +75006,7 @@
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 www.hijavuvi.top
 0.0.0.0 classifiedventures1.112.2o7.net
+0.0.0.0 www.bricstorede.com
 0.0.0.0 morsebasol.store
 0.0.0.0 www.crstzkd.eu.cc
 0.0.0.0 cdn.parsely.com
@@ -76098,7 +76123,6 @@
 0.0.0.0 wildcard.outbrain.com.edgekey.net
 0.0.0.0 www.vestagioren.com
 0.0.0.0 www.gotobestlive.com
-0.0.0.0 reactads.engine.adglare.net
 0.0.0.0 www.olx.ofe83204.sbs
 0.0.0.0 rochecapitoire.store
 0.0.0.0 www.olx.oferta2568902.top
@@ -77107,6 +77131,7 @@
 0.0.0.0 plnk883.top
 0.0.0.0 www.sidalave.digital
 0.0.0.0 www.wolfportal.net
+0.0.0.0 cdn.total-media.net
 0.0.0.0 www.ananashotel.com
 0.0.0.0 savcxvsdfsee.eu.cc
 0.0.0.0 www.dhllaishe.eu.cc
@@ -77733,6 +77758,7 @@
 0.0.0.0 content.worldnow.com
 0.0.0.0 www.lonelycheatingwives.com
 0.0.0.0 tyveriq.digital
+0.0.0.0 www.superga-pl.com
 0.0.0.0 nl4.hit.stat24.com
 0.0.0.0 tpciletsgo.112.2o7.net
 0.0.0.0 tags.tiqcdn.com
@@ -79459,6 +79485,7 @@
 0.0.0.0 www.truly6-sed84.cfd
 0.0.0.0 j.traffichunt.com
 0.0.0.0 mobilegamerstats.com
+0.0.0.0 ad.imediaaudiences.com
 0.0.0.0 lg1.brandreachsys.com
 0.0.0.0 www.aldi.quillasstore.shop
 0.0.0.0 track.adsfast.com
@@ -82971,7 +82998,6 @@
 0.0.0.0 vextri-qalod.top
 0.0.0.0 www.pl-7f3i-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 detect.rayjump.com
-0.0.0.0 www.almondnetworks.com
 0.0.0.0 tallafin.com
 0.0.0.0 www.tarlagasso.casa
 0.0.0.0 agasaroholdings.com
@@ -83016,7 +83042,6 @@
 0.0.0.0 rubiconproject.com
 0.0.0.0 frovik.shop
 0.0.0.0 stackadaptdisplay515602019759.s.moatpixel.com
-0.0.0.0 21616.eu.cc
 0.0.0.0 cdn.goftino.com
 0.0.0.0 www.vinted.oferta27bw9qd3b384bke.sbs
 0.0.0.0 gustomagro.it
@@ -85659,7 +85684,6 @@
 0.0.0.0 athenora-ai.cfd
 0.0.0.0 www.gentracqua.store
 0.0.0.0 api-telemetry.servers.getgo.com
-0.0.0.0 www.piperrattr.store
 0.0.0.0 www.transakcja857321.sbs
 0.0.0.0 www.eburnean-socque.shop
 0.0.0.0 www.shslpskl.top
@@ -86563,6 +86587,7 @@
 0.0.0.0 flashcasino.com
 0.0.0.0 cz8.clickzzs.nl
 0.0.0.0 fileidunbackup.com
+0.0.0.0 www.vinted.pi-oferta877815.lat
 0.0.0.0 pinensilkw.store
 0.0.0.0 cl-data-sg.ads.heytapmobi.com
 0.0.0.0 ifa.pornhublive.com
@@ -89347,6 +89372,7 @@
 0.0.0.0 www.saccoporfi.casa
 0.0.0.0 vinted.ogloszenia-oferty24.sbs
 0.0.0.0 www.nmkoy.cyou
+0.0.0.0 truly8-facilis10.cfd
 0.0.0.0 acdn.adnxs-simple.com
 0.0.0.0 vinted.kup-aukcja9273.lol
 0.0.0.0 teenrevenue.com
@@ -90017,6 +90043,7 @@
 0.0.0.0 biedronkowe-karty.24.eu
 0.0.0.0 www.streameli.com
 0.0.0.0 123-tracker.com
+0.0.0.0 affiliatetracking.net
 0.0.0.0 nmmodesto.112.2o7.net
 0.0.0.0 olx.smart-97952.cfd
 0.0.0.0 dnlbrsz.eu.cc
@@ -92412,6 +92439,7 @@
 0.0.0.0 www.havorent.shop
 0.0.0.0 www.homla-ofertas.shop
 0.0.0.0 aldi.peyotestitch.shop
+0.0.0.0 www.capuday.com
 0.0.0.0 mxptint.net
 0.0.0.0 www.dcm5.com
 0.0.0.0 www.ciluri.top
@@ -92601,6 +92629,7 @@
 0.0.0.0 17058.engine.mobileapptracking.com
 0.0.0.0 dyskontpl.com
 0.0.0.0 slckg-2p3vy.ads.tremorhub.com
+0.0.0.0 fhg.digitaldesire.com
 0.0.0.0 vis.vi-serve.com
 0.0.0.0 aldi.dippedcandle.shop
 0.0.0.0 i.flashtalking.com
@@ -93118,6 +93147,7 @@
 0.0.0.0 sliczneukrainki.pl
 0.0.0.0 www.zqcplrenee.shop
 0.0.0.0 ads.mmania.com
+0.0.0.0 neo.go.sonobi.com
 0.0.0.0 jijsonline.112.2o7.net
 0.0.0.0 babycentercom.112.2o7.net
 0.0.0.0 stzkvnd.bond
@@ -94497,6 +94527,7 @@
 0.0.0.0 cdn.gumgum.com
 0.0.0.0 www.speedgate.shop
 0.0.0.0 pk-dostarczenie01854.cyou
+0.0.0.0 jadcenter.com
 0.0.0.0 applovin2-asia-imp.aarki.net
 0.0.0.0 snowy-boat-8f2c.bridiewendy673nhs1-66d.workers.dev
 0.0.0.0 www.supramanip.store
@@ -96268,6 +96299,7 @@
 0.0.0.0 meliaz.com
 0.0.0.0 ssl.siteimprove.com
 0.0.0.0 www.3vig.com
+0.0.0.0 qqituals.shop
 0.0.0.0 www.apimar-polski.lovable.app
 0.0.0.0 www.truly9-saepe55.cfd
 0.0.0.0 vinted.pl-772001917q228oferta2277171009.cfd
@@ -96412,6 +96444,7 @@
 0.0.0.0 pasta.esfile.duapps.com
 0.0.0.0 olaroka.fashion
 0.0.0.0 www.pldticketing.com
+0.0.0.0 www29.a8.net
 0.0.0.0 oracleinfinity.io.edgekey.net
 0.0.0.0 dnlvisi.casa
 0.0.0.0 veads.veinteractive.com
@@ -96536,6 +96569,7 @@
 0.0.0.0 rapidofincoura-software.com
 0.0.0.0 pl47.landofm.com
 0.0.0.0 neronix-hivo-maxpro.com
+0.0.0.0 www.fmoewpfn.shop
 0.0.0.0 aptabase.com
 0.0.0.0 www.tradingcapital.ltd
 0.0.0.0 qj6kft.casa
