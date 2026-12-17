@@ -1,4 +1,4 @@
-# Update time: 2026-12-17 13:36:44
+# Update time: 2026-12-18 01:52:06
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -2060,7 +2060,6 @@
 0.0.0.0 hk2sch130020729.wns.windows.com
 0.0.0.0 bn3sch020010629.wns.windows.com
 0.0.0.0 eaus2watcab01.blob.core.windows.net
-0.0.0.0 c.atdmt.com
 0.0.0.0 bn3sch020010635.wns.windows.com
 0.0.0.0 hk2sch130020854.wns.windows.com
 0.0.0.0 ieonlinews.microsoft.com
@@ -2156,7 +2155,6 @@
 0.0.0.0 v10.vortex-win.data.microsoft.com
 0.0.0.0 cds1209.lon.llnw.net
 0.0.0.0 cds27.ory.llnw.net
-0.0.0.0 view.atdmt.com
 0.0.0.0 cds20469.lcy.llnw.net
 0.0.0.0 hk2sch130021638.wns.windows.com
 0.0.0.0 geo.settings.data.microsoft.com.akadns.net
@@ -2193,7 +2191,6 @@
 0.0.0.0 cds20495.lcy.llnw.net
 0.0.0.0 hk2sch130021554.wns.windows.com
 0.0.0.0 msedge.net
-0.0.0.0 a.rad.msn.com
 0.0.0.0 bn3sch020020322.wns.windows.com
 0.0.0.0 cds1.stn.llnw.net
 0.0.0.0 db3aqu.atdmt.com
@@ -2205,7 +2202,6 @@
 0.0.0.0 bn3sch020010636.wns.windows.com
 0.0.0.0 hk2sch130021654.wns.windows.com
 0.0.0.0 v10-win.vortex.data.microsoft.com.akadns.net
-0.0.0.0 secure.adnxs.com
 0.0.0.0 cds407.fra.llnw.net
 0.0.0.0 b.rad.msn.com
 0.0.0.0 cds458.lcy.llnw.net
@@ -2221,7 +2217,6 @@
 0.0.0.0 cds483.lcy.llnw.net
 0.0.0.0 test.activity.windows.com
 0.0.0.0 hk2sch130021544.wns.windows.com
-0.0.0.0 adnxs.com
 0.0.0.0 cds836.lon.llnw.net
 0.0.0.0 bn4sch101123108.wns.windows.com
 0.0.0.0 cds21207.lon.llnw.net
@@ -2258,12 +2253,10 @@
 0.0.0.0 cds20443.lcy.llnw.net
 0.0.0.0 hk2sch130020732.wns.windows.com
 0.0.0.0 cds299.lcy.llnw.net
-0.0.0.0 ec.atdmt.com
 0.0.0.0 ca.telemetry.microsoft.com
 0.0.0.0 cds818.lon.llnw.net
 0.0.0.0 bn3sch020010631.wns.windows.com
 0.0.0.0 kmwatson.events.data.microsoft.com
-0.0.0.0 m.adnxs.com
 0.0.0.0 bn4sch101121714.wns.windows.com
 0.0.0.0 uks.b.prd.ags.trafficmanager.net
 0.0.0.0 cds1289.lon.llnw.net
@@ -2292,7 +2285,6 @@
 0.0.0.0 hk2sch130022049.wns.windows.com
 0.0.0.0 flex.msn.com
 0.0.0.0 mobile.pipe.aria.microsoft.com
-0.0.0.0 aidps.atdmt.com
 0.0.0.0 hk2sch130020924.wns.windows.com
 0.0.0.0 cds21321.lon.llnw.net
 0.0.0.0 cds815.lon.llnw.net
@@ -2510,6 +2502,7 @@
 0.0.0.0 spark.ad4game.com
 0.0.0.0 ns8.adk2x.com
 0.0.0.0 m.xxkio.com
+0.0.0.0 ads.mopub.com
 0.0.0.0 fz.letv.com
 0.0.0.0 l.yidianzixun.com
 0.0.0.0 xshellcn.com
@@ -2578,6 +2571,7 @@
 0.0.0.0 dd.wx16999.com
 0.0.0.0 sit.gentags.net
 0.0.0.0 api721.analysys.cn
+0.0.0.0 c.atdmt.com
 0.0.0.0 ads.wapx.cn
 0.0.0.0 pibaba.com.cn
 0.0.0.0 8b4pea.c.admaster.com.cn
@@ -2715,6 +2709,7 @@
 0.0.0.0 g1.08160.cn
 0.0.0.0 s117.cnzz.com
 0.0.0.0 video.ureport.push.qq.com
+0.0.0.0 ads.nexage.com
 0.0.0.0 kstj.baidu.com
 0.0.0.0 reg.wisecleaner.com
 0.0.0.0 loadm.exelator.com
@@ -2733,6 +2728,7 @@
 0.0.0.0 vista.tgbusdata.cn
 0.0.0.0 buyimg.bianxianmao.com
 0.0.0.0 catalog.video.msn.com
+0.0.0.0 aidps.atdmt.com
 0.0.0.0 nsclick.baidu.com
 0.0.0.0 www.xavingtsun.com
 0.0.0.0 v.lelangegg.cn
@@ -2881,6 +2877,7 @@
 0.0.0.0 asv.nuggad.net
 0.0.0.0 choice.microsoft.com.nsatc.net
 0.0.0.0 e.gsycdb.com
+0.0.0.0 secure.adnxs.com
 0.0.0.0 ic.aliyune.xyz
 0.0.0.0 p.aty.sohu.com
 0.0.0.0 tf.caohua.com
@@ -4068,7 +4065,6 @@
 0.0.0.0 tracker.tgbus.com
 0.0.0.0 rescn.u3.ucweb.com
 0.0.0.0 count.game.pps.tv
-0.0.0.0 ads.admarvel.com
 0.0.0.0 count.mail.163.com
 0.0.0.0 tjlog.easou.com
 0.0.0.0 m.data.mob.com
@@ -4134,7 +4130,6 @@
 0.0.0.0 mlb.did.ijinshan.com
 0.0.0.0 btn.onlylady.com
 0.0.0.0 titan01.babytree.com
-0.0.0.0 ads.yahoo.com
 0.0.0.0 b17.wenjutv.com
 0.0.0.0 e.xkqpco.com.com
 0.0.0.0 images.tyyjzs.cn
@@ -5259,6 +5254,7 @@
 0.0.0.0 ca.w8.com.cn
 0.0.0.0 j.xingshangnet.com
 0.0.0.0 e.coenr.com
+0.0.0.0 view.atdmt.com
 0.0.0.0 pc.5151gj.com
 0.0.0.0 tj.dushu.ru
 0.0.0.0 pvsite.zol.com.cn
@@ -5725,6 +5721,7 @@
 0.0.0.0 r.dmp.sina.com.cn
 0.0.0.0 download.wan.sohu.com
 0.0.0.0 dg.yiran686.cn
+0.0.0.0 ec.atdmt.com
 0.0.0.0 bd-js.baixing.net
 0.0.0.0 d9w.fl1c.com
 0.0.0.0 hao549.com
@@ -6223,7 +6220,6 @@
 0.0.0.0 js4.eastmoney.com
 0.0.0.0 mpush-api.aliyun.com
 0.0.0.0 update.sdk.jiguang.cn
-255.255.255.255	broadcasthost
 0.0.0.0 e.dydd.xyz
 0.0.0.0 www.vegaschina.cn
 0.0.0.0 tpush.html5.qq.com
@@ -7167,6 +7163,7 @@
 0.0.0.0 ad.winrar.com.cn
 0.0.0.0 v.tf.360.cn
 0.0.0.0 s89.cnzz.com
+0.0.0.0 ads.mp.mydas.mobi
 0.0.0.0 m.emgwq.com
 0.0.0.0 secure-yt.imrworldwide.com
 0.0.0.0 adspaces.ero-advertising.com
@@ -8691,6 +8688,7 @@
 0.0.0.0 an.yandex.ru
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 p.lu.sogou.com
+0.0.0.0 m.adnxs.com
 0.0.0.0 stats.cn.ronghub.com
 0.0.0.0 stat-z.xywy.com
 0.0.0.0 yiqitiao.chushoushijian.cn
@@ -9096,7 +9094,6 @@
 0.0.0.0 nmcommancomedia.112.2o7.net
 0.0.0.0 ads.tmcs.net
 0.0.0.0 smibs.112.2o7.net
-0.0.0.0 ads.mopub.com
 0.0.0.0 lap-click.tr.line.me
 0.0.0.0 microsoft-cnd.com
 0.0.0.0 websiteeco.com
@@ -9293,7 +9290,6 @@
 0.0.0.0 bidclix.net
 0.0.0.0 ox-d.hypeads.org
 0.0.0.0 ask-gps.ru
-0.0.0.0 ads.nexage.com
 0.0.0.0 ads.catholic.org
 0.0.0.0 www.cookoven.com
 0.0.0.0 c.ie.msn.com
@@ -10674,6 +10670,7 @@
 0.0.0.0 oascentral.washtimes.com
 0.0.0.0 nyttechnology.112.2o7.net
 0.0.0.0 aolsvc.122.2o7.net
+0.0.0.0 ads.admarvel.com
 0.0.0.0 photos8.pop6.com
 0.0.0.0 www.apogara.plus.com
 0.0.0.0 dra.amazon-adsystem.com
@@ -10738,6 +10735,7 @@
 0.0.0.0 sajour.fr
 0.0.0.0 ws03.home.sapo.pt
 0.0.0.0 consumerspanel.frge.io
+0.0.0.0 ads.yahoo.com
 0.0.0.0 www8.counter.bloke.com
 0.0.0.0 wahoha.com
 0.0.0.0 data.murdoog.com
@@ -12818,6 +12816,7 @@
 0.0.0.0 laxnws.112.2o7.net
 0.0.0.0 s3-ap-southeast-2-amazonaws.com
 0.0.0.0 clicksor.com
+255.255.255.255	broadcasthost
 0.0.0.0 openais.maricosnc.it
 0.0.0.0 nytimesnonsampled.112.2o7.net
 0.0.0.0 w124.hitbox.com
@@ -14755,6 +14754,7 @@
 0.0.0.0 al.5.p2l.info
 0.0.0.0 imserv00x.adtech.us
 0.0.0.0 www.adtrix.com
+0.0.0.0 adnxs.com
 0.0.0.0 www.framermotionplayground.com
 0.0.0.0 admonkey.dapper.net
 0.0.0.0 counter34.bravenet.com
@@ -18546,6 +18546,7 @@
 0.0.0.0 dropbox-en.com
 0.0.0.0 adserver.livejournal.com
 0.0.0.0 netads.hotwired.com
+0.0.0.0 a.rad.msn.com
 0.0.0.0 scyxj.comfortykive.xyz
 0.0.0.0 ph-ad17.focalink.com
 0.0.0.0 ads.northjersey.com
@@ -20097,7 +20098,6 @@
 0.0.0.0 www.kolks.nl
 0.0.0.0 app3.letmacwork.world
 0.0.0.0 0.lift.openhorse.me
-0.0.0.0 ads.mp.mydas.mobi
 0.0.0.0 toprxshopplace.com
 0.0.0.0 www.brghterimagelab.com
 0.0.0.0 pexkr.comfortykive.xyz
@@ -29038,7 +29038,6 @@
 127.0.0.1 buyu9966.com
 127.0.0.1 uds24.com
 127.0.0.1 www.3152018.com
-127.0.0.1 0oaqgsk54hm5.com
 127.0.0.1 buyu9923.com
 127.0.0.1 redpaper-10006092.cos.myqcloud.com
 127.0.0.1 www.yueba423.com
@@ -30888,7 +30887,6 @@
 127.0.0.1 files.jb51.net
 127.0.0.1 www.495495.com
 127.0.0.1 haixiutv.com
-127.0.0.1 star.86uk.com
 127.0.0.1 fans.91p20.space
 127.0.0.1 www.pj39330.com
 127.0.0.1 dl.2345.com
@@ -34860,7 +34858,6 @@
 0.0.0.0 istracrapo.casa
 0.0.0.0 scripts.host.bannerflow.com
 0.0.0.0 www.truly2-illum61.cfd
-0.0.0.0 bsrnvzt.bond
 0.0.0.0 www.demorunpes.casa
 0.0.0.0 www.littleblock.shop
 0.0.0.0 ehow.us.intellitxt.com
@@ -45294,7 +45291,6 @@
 0.0.0.0 overdrivevideochat.com
 0.0.0.0 truly6-molestias19.cfd
 0.0.0.0 pwrfcia.com
-0.0.0.0 www.solaria-ar.com
 0.0.0.0 coronaledorio.space
 0.0.0.0 quarterserver.de
 0.0.0.0 miquenor.online
@@ -45804,7 +45800,6 @@
 0.0.0.0 wpad.engineer
 0.0.0.0 fiscascene.casa
 0.0.0.0 www.prismafruttelia-it.com
-0.0.0.0 www.systemcheck-stay.com
 0.0.0.0 www.weishathwar.lovable.app
 0.0.0.0 gavulenor.info
 0.0.0.0 cerine-posals.icu
@@ -46392,7 +46387,6 @@
 0.0.0.0 frostfieldstore.shop
 0.0.0.0 email-reflex.com
 0.0.0.0 noyaumodevo.online
-0.0.0.0 www.rwqegv.weryfi-392x.pl
 0.0.0.0 www.halanine-jadidar.sbs
 0.0.0.0 www.mitririfum.casa
 0.0.0.0 post.spmailtechno.com
@@ -57153,7 +57147,6 @@
 0.0.0.0 www.newsspypro.com
 0.0.0.0 www.foto-zdjecia.24.eu
 0.0.0.0 metrics.samsclub.com
-0.0.0.0 www.68-210-150-228.cprapid.com
 0.0.0.0 www.cortexaiapp.digital
 0.0.0.0 fullrestore.net
 0.0.0.0 cadrufen.com
@@ -88981,7 +88974,6 @@
 0.0.0.0 www.fideluora.click
 0.0.0.0 smetrics.avnet.com
 0.0.0.0 www.avanyx.pro
-0.0.0.0 www.shelrigrva.shop
 0.0.0.0 www.pevnoctvi-ai.com
 0.0.0.0 n.ads5-adnow.com
 0.0.0.0 events-collector-api.viacom.tech
@@ -90862,7 +90854,6 @@
 0.0.0.0 ad-nieuws.pro
 0.0.0.0 rubiconproject.com
 0.0.0.0 stackadaptdisplay515602019759.s.moatpixel.com
-0.0.0.0 21616.eu.cc
 0.0.0.0 www.daevrny.icu
 0.0.0.0 cdn.goftino.com
 0.0.0.0 gustomagro.it
@@ -100766,7 +100757,6 @@
 0.0.0.0 flowto.it
 0.0.0.0 firmwealthgrove.shop
 0.0.0.0 www.nordicai-se.com
-0.0.0.0 aldi.minivgraro.shop
 0.0.0.0 aldi.zippyrobot.shop
 0.0.0.0 www.d15voiknbupdf5.cloudfront.net
 0.0.0.0 www.pisinolo.top
