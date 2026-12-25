@@ -1,4 +1,4 @@
-# Update time: 2026-12-25 13:41:01
+# Update time: 2026-12-26 02:38:17
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -3943,6 +3943,7 @@
 0.0.0.0 s.vaedan.top
 0.0.0.0 sit.pagechoice.net
 0.0.0.0 toruk.tanx.com
+0.0.0.0 adserver.yahoo.com
 0.0.0.0 bdlm.120askimages.com
 0.0.0.0 ad.player.baidu.com
 0.0.0.0 www.9948000.com
@@ -4898,6 +4899,7 @@
 0.0.0.0 guce.advertising.com
 0.0.0.0 cpro.zol.com.cn
 0.0.0.0 img.ferlie.net
+0.0.0.0 a.baidu.com
 0.0.0.0 cee1.iteye.com
 0.0.0.0 slides.discovery.tom.com
 0.0.0.0 e.fcunq.com
@@ -7174,6 +7176,7 @@
 0.0.0.0 s89.cnzz.com
 0.0.0.0 m.emgwq.com
 0.0.0.0 secure-yt.imrworldwide.com
+0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 t.channeladvisor.com
 0.0.0.0 mp.sohu.com
 0.0.0.0 ads.feelingtouch.com
@@ -8681,6 +8684,7 @@
 0.0.0.0 debug.mssp.adunite.com
 0.0.0.0 offline-adv.oray.com
 0.0.0.0 temai.m.taobao.com
+0.0.0.0 an.yandex.ru
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 p.lu.sogou.com
 0.0.0.0 stats.cn.ronghub.com
@@ -13718,7 +13722,6 @@
 0.0.0.0 www.russian-sex.com
 0.0.0.0 www.diperformancetransmissions.com
 0.0.0.0 www.gmads.net
-0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 click.maaxmarket.com
 0.0.0.0 ads.shovtvnet.com
 0.0.0.0 ads51.console.adtarget.com.tr
@@ -15142,7 +15145,6 @@
 0.0.0.0 benefitsorganic.com
 0.0.0.0 ad.prv.pl
 0.0.0.0 ccieurope.fr
-0.0.0.0 an.yandex.ru
 0.0.0.0 ad.fr.doubleclick.net
 0.0.0.0 office.officenet.co.kr
 0.0.0.0 media7.popmarker.com
@@ -16997,7 +16999,6 @@
 0.0.0.0 ads.adsrvmedia.com
 0.0.0.0 bestwatersystems.net
 0.0.0.0 rtb19.adscience.nl
-0.0.0.0 adserver.yahoo.com
 0.0.0.0 espub.fr
 0.0.0.0 games.superappbox.com
 0.0.0.0 www.wrestlewebnews.com
@@ -17947,7 +17948,6 @@
 0.0.0.0 syngeta.fr
 0.0.0.0 js.hsleadflows.net
 0.0.0.0 www.bitmedia.io
-0.0.0.0 a.baidu.com
 0.0.0.0 www.magento-analytics.com
 0.0.0.0 www.ndbsoft.be
 0.0.0.0 last-chainleash.net
@@ -34916,7 +34916,6 @@
 0.0.0.0 istracrapo.casa
 0.0.0.0 scripts.host.bannerflow.com
 0.0.0.0 www.truly2-illum61.cfd
-0.0.0.0 bsrnvzt.bond
 0.0.0.0 www.demorunpes.casa
 0.0.0.0 www.littleblock.shop
 0.0.0.0 ehow.us.intellitxt.com
@@ -37035,6 +37034,7 @@
 0.0.0.0 www.snap.cba.pl
 0.0.0.0 shrillspoon.com
 0.0.0.0 tr.alphonso.tv
+0.0.0.0 totidow.info
 0.0.0.0 www.qvo2s.mobilefuturetech.buzz
 0.0.0.0 www.steadfastinvestment.pro
 0.0.0.0 gulli.de.intellitxt.com
@@ -43395,6 +43395,7 @@
 0.0.0.0 www.skjold-verdivik.com
 0.0.0.0 veloxalerox.live
 0.0.0.0 auriveo-finance.org
+0.0.0.0 yvxjsixn.eu
 0.0.0.0 scricporte.casa
 0.0.0.0 www.cuotanexapartners.com
 0.0.0.0 reneeopole.shop
@@ -46232,7 +46233,6 @@
 0.0.0.0 www.skinsworkshop.com
 0.0.0.0 track.dws.com
 0.0.0.0 lydiaaisolution.shop
-0.0.0.0 kvantrentora-ai.com
 0.0.0.0 stats.libresse.no
 0.0.0.0 imp9.bidgear.com
 0.0.0.0 apteka-antykoncepcja.pl
@@ -61217,7 +61217,6 @@
 0.0.0.0 smetrics.bbb.org
 0.0.0.0 www.oferta-8263.sbs
 0.0.0.0 qubitradeai-app.org
-0.0.0.0 incanriven.store
 0.0.0.0 jssdkcdn.mparticle.com
 0.0.0.0 tracking.tv.zing.vn
 0.0.0.0 yvcsbxgip.digital
@@ -67052,6 +67051,7 @@
 0.0.0.0 www.pizzarewal.pl
 0.0.0.0 pepcortexatom-app.digital
 0.0.0.0 www.spollprimi.store
+0.0.0.0 www.lmfrdiscountshop.com
 0.0.0.0 futuro-dexlink-jp.com
 0.0.0.0 oportarium.com
 0.0.0.0 widget.va.us.criteo.com
@@ -69053,7 +69053,6 @@
 0.0.0.0 img.parked.ru #[Parking Service]
 0.0.0.0 magnetise.io
 0.0.0.0 www.renditanzia.shop
-0.0.0.0 loyal-rendvasance.com
 0.0.0.0 oewa.at
 0.0.0.0 dnlvilh.sbs
 0.0.0.0 www.harborcapitio.store
@@ -69692,6 +69691,7 @@
 0.0.0.0 www.solid-borgenikken.pro
 0.0.0.0 brookwovenco.com
 0.0.0.0 fundalitengs.digital
+0.0.0.0 quietgrovedepot.shop
 0.0.0.0 truly6-reiciendis78.cfd
 0.0.0.0 www.scrap5.store
 0.0.0.0 khoilocvuong.digital
@@ -76013,6 +76013,7 @@
 0.0.0.0 www.1001movies.com
 0.0.0.0 sparedecur.store
 0.0.0.0 cordexgptengine.digital
+0.0.0.0 deft-swaphaldine.live
 0.0.0.0 en.likefever.org # Facebook trojan
 0.0.0.0 as.sp.impact-ad.jp
 0.0.0.0 the-calderavisionai.com
@@ -81984,7 +81985,6 @@
 0.0.0.0 www.pnif.cloud
 0.0.0.0 www.groman.pro
 0.0.0.0 app-icons.apptentive.com
-0.0.0.0 hotapi-va.isnssdk.com
 0.0.0.0 doucelie.store
 0.0.0.0 scufferpolskas.com
 0.0.0.0 www.3-letter-domains.net
@@ -90955,6 +90955,7 @@
 0.0.0.0 truly6-qui33.cfd
 0.0.0.0 www.olx.transakcja951823612436521451236.sbs
 0.0.0.0 dimoradellapizzuta.it
+0.0.0.0 www.aukcja-73819465.cfd
 0.0.0.0 aldi.limestonework.shop
 0.0.0.0 www.udzielepozyczkiprywatnejszybko.pl
 0.0.0.0 noticemeta-43cd.alertinboxcase.workers.dev
@@ -91800,7 +91801,6 @@
 0.0.0.0 ad-nieuws.pro
 0.0.0.0 rubiconproject.com
 0.0.0.0 stackadaptdisplay515602019759.s.moatpixel.com
-0.0.0.0 21616.eu.cc
 0.0.0.0 www.daevrny.icu
 0.0.0.0 cdn.goftino.com
 0.0.0.0 gustomagro.it
@@ -96431,7 +96431,6 @@
 0.0.0.0 www.facebook-zamowienia.company.site
 0.0.0.0 petririmod.casa
 0.0.0.0 blogroll.livedoor.net
-0.0.0.0 www.302br.net
 0.0.0.0 fidelisinviona.live
 0.0.0.0 www.afflaassev.casa
 0.0.0.0 www.clartefincore-system.pro
@@ -96804,7 +96803,6 @@
 0.0.0.0 4.blissfullyzebra.com
 0.0.0.0 ping.ublock.org
 0.0.0.0 mindarcadeonline.shop
-0.0.0.0 cinnabar-brogue.shop
 0.0.0.0 la-deslaration-d-hier-en-direst-d-elise-luset.site
 0.0.0.0 www.coniazzura.shop
 0.0.0.0 forteca-gier.com
@@ -96842,7 +96840,6 @@
 0.0.0.0 counters.auctiva.com # tracking by
 0.0.0.0 wealthorex-cz.net
 0.0.0.0 cerulean-dentil.shop
-0.0.0.0 oferta90382.click
 0.0.0.0 www.valutorre.co
 0.0.0.0 clit.sextracker.com
 0.0.0.0 mobad.ijinshan.com
@@ -101830,7 +101827,6 @@
 0.0.0.0 flowto.it
 0.0.0.0 firmwealthgrove.shop
 0.0.0.0 www.nordicai-se.com
-0.0.0.0 aldi.minivgraro.shop
 0.0.0.0 www.d15voiknbupdf5.cloudfront.net
 0.0.0.0 www.pisinolo.top
 0.0.0.0 tracking.olx.com
@@ -103522,6 +103518,7 @@
 0.0.0.0 www.fd66go.noravelixtra.online
 0.0.0.0 beacon.ztgame.com
 0.0.0.0 www.hotflix-32.org
+0.0.0.0 baykar-devlet-destekli-projesi.sbs
 0.0.0.0 www.aizdiharai.pro
 0.0.0.0 a-c-engine.com
 0.0.0.0 profitsitesbiz.com
