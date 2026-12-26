@@ -1,4 +1,4 @@
-# Update time: 2026-12-26 02:38:17
+# Update time: 2026-12-26 13:36:37
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -2606,7 +2606,6 @@
 0.0.0.0 dd.wx16999.com
 0.0.0.0 sit.gentags.net
 0.0.0.0 api721.analysys.cn
-0.0.0.0 ads.wapx.cn
 0.0.0.0 pibaba.com.cn
 0.0.0.0 8b4pea.c.admaster.com.cn
 0.0.0.0 i.ipinyou.com
@@ -7131,7 +7130,6 @@
 0.0.0.0 a-cn.duoyi.com
 0.0.0.0 ssdk.adkmob.com
 0.0.0.0 s.17173cdn.com
-0.0.0.0 ads2.contentabc.com
 0.0.0.0 www.jiq336.com
 0.0.0.0 qianclick.baidu.com
 0.0.0.0 xn--wxtr9fwyxk9c.top
@@ -8139,7 +8137,6 @@
 0.0.0.0 un2.banmamedia.com
 0.0.0.0 api.cpu.baidu.com
 0.0.0.0 mil.gbzumh.cn
-0.0.0.0 ads.waps.cn
 0.0.0.0 lkme.cc
 0.0.0.0 www.203710.com
 0.0.0.0 updates-s3.binaryage.com
@@ -9151,6 +9148,7 @@
 0.0.0.0 advertising.paltalk.com
 0.0.0.0 gravitron.chron.com
 0.0.0.0 oascentral.rcrnews.com
+0.0.0.0 ads.wapx.cn
 0.0.0.0 creditmuteuel.fr
 0.0.0.0 www.auto-runmz.com
 0.0.0.0 www.moncasinoonline.com
@@ -13668,6 +13666,7 @@
 0.0.0.0 www.clickspring.net	#used by a spyware product called PurityScan
 0.0.0.0 www.homewares.org
 0.0.0.0 tracker.mattel.com
+0.0.0.0 ads2.contentabc.com
 0.0.0.0 dailynewstonight.com
 0.0.0.0 newlovez3.co
 0.0.0.0 www.obesitycheck.com
@@ -14655,6 +14654,7 @@
 0.0.0.0 static.oroll.com
 0.0.0.0 secimage.adtech.fr
 0.0.0.0 exipure.net
+0.0.0.0 ads.waps.cn
 0.0.0.0 mtvn.112.2o7.net
 0.0.0.0 cc-dt.com
 0.0.0.0 www.affiliation-france.com
@@ -29721,6 +29721,7 @@
 127.0.0.1 www7b.j8inn1zektoe.com
 127.0.0.1 www.mfjegjqb.com
 127.0.0.1 dl.360safe.com
+127.0.0.1 ysb76.com
 127.0.0.1 ososoo.com
 127.0.0.1 xapi.juicyads.com
 127.0.0.1 ads.adsniper.ru
@@ -37034,7 +37035,6 @@
 0.0.0.0 www.snap.cba.pl
 0.0.0.0 shrillspoon.com
 0.0.0.0 tr.alphonso.tv
-0.0.0.0 totidow.info
 0.0.0.0 www.qvo2s.mobilefuturetech.buzz
 0.0.0.0 www.steadfastinvestment.pro
 0.0.0.0 gulli.de.intellitxt.com
@@ -67051,7 +67051,6 @@
 0.0.0.0 www.pizzarewal.pl
 0.0.0.0 pepcortexatom-app.digital
 0.0.0.0 www.spollprimi.store
-0.0.0.0 www.lmfrdiscountshop.com
 0.0.0.0 futuro-dexlink-jp.com
 0.0.0.0 oportarium.com
 0.0.0.0 widget.va.us.criteo.com
@@ -69691,7 +69690,6 @@
 0.0.0.0 www.solid-borgenikken.pro
 0.0.0.0 brookwovenco.com
 0.0.0.0 fundalitengs.digital
-0.0.0.0 quietgrovedepot.shop
 0.0.0.0 truly6-reiciendis78.cfd
 0.0.0.0 www.scrap5.store
 0.0.0.0 khoilocvuong.digital
@@ -76013,7 +76011,6 @@
 0.0.0.0 www.1001movies.com
 0.0.0.0 sparedecur.store
 0.0.0.0 cordexgptengine.digital
-0.0.0.0 deft-swaphaldine.live
 0.0.0.0 en.likefever.org # Facebook trojan
 0.0.0.0 as.sp.impact-ad.jp
 0.0.0.0 the-calderavisionai.com
@@ -81985,6 +81982,7 @@
 0.0.0.0 www.pnif.cloud
 0.0.0.0 www.groman.pro
 0.0.0.0 app-icons.apptentive.com
+0.0.0.0 hotapi-va.isnssdk.com
 0.0.0.0 doucelie.store
 0.0.0.0 scufferpolskas.com
 0.0.0.0 www.3-letter-domains.net
@@ -88096,6 +88094,7 @@
 0.0.0.0 knottedgrovedepot.shop
 0.0.0.0 www.aldi.bathgoods.shop
 0.0.0.0 www.quantazzurrox.it
+0.0.0.0 ads.easy-forex.com
 0.0.0.0 www.dk-fk0173.sbs
 0.0.0.0 q.addthis.com
 0.0.0.0 amdvtest.112.2o7.net
@@ -90464,6 +90463,7 @@
 0.0.0.0 www.telelioseb.shop
 0.0.0.0 tag.apxlv.com
 0.0.0.0 stalcuta.lovable.app
+0.0.0.0 www.irostzk.icu
 0.0.0.0 www.ledovy-kapiton.live
 0.0.0.0 shoplidl-uk.ebonyilmenite.shop
 0.0.0.0 cs-gra.pl
@@ -90955,7 +90955,6 @@
 0.0.0.0 truly6-qui33.cfd
 0.0.0.0 www.olx.transakcja951823612436521451236.sbs
 0.0.0.0 dimoradellapizzuta.it
-0.0.0.0 www.aukcja-73819465.cfd
 0.0.0.0 aldi.limestonework.shop
 0.0.0.0 www.udzielepozyczkiprywatnejszybko.pl
 0.0.0.0 noticemeta-43cd.alertinboxcase.workers.dev
@@ -96431,6 +96430,7 @@
 0.0.0.0 www.facebook-zamowienia.company.site
 0.0.0.0 petririmod.casa
 0.0.0.0 blogroll.livedoor.net
+0.0.0.0 www.302br.net
 0.0.0.0 fidelisinviona.live
 0.0.0.0 www.afflaassev.casa
 0.0.0.0 www.clartefincore-system.pro
@@ -103518,7 +103518,6 @@
 0.0.0.0 www.fd66go.noravelixtra.online
 0.0.0.0 beacon.ztgame.com
 0.0.0.0 www.hotflix-32.org
-0.0.0.0 baykar-devlet-destekli-projesi.sbs
 0.0.0.0 www.aizdiharai.pro
 0.0.0.0 a-c-engine.com
 0.0.0.0 profitsitesbiz.com
