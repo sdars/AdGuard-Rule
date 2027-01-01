@@ -1,4 +1,4 @@
-# Update time: 2027-01-01 14:28:54
+# Update time: 2027-01-02 03:43:41
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -2539,7 +2539,6 @@
 0.0.0.0 spark.ad4game.com
 0.0.0.0 ns8.adk2x.com
 0.0.0.0 m.xxkio.com
-0.0.0.0 ads.mopub.com
 0.0.0.0 fz.letv.com
 0.0.0.0 l.yidianzixun.com
 0.0.0.0 xshellcn.com
@@ -2743,7 +2742,6 @@
 0.0.0.0 g1.08160.cn
 0.0.0.0 s117.cnzz.com
 0.0.0.0 video.ureport.push.qq.com
-0.0.0.0 ads.nexage.com
 0.0.0.0 kstj.baidu.com
 0.0.0.0 reg.wisecleaner.com
 0.0.0.0 loadm.exelator.com
@@ -2925,7 +2923,6 @@
 0.0.0.0 cntrack.madserving.com
 0.0.0.0 nfh.cnshef.com
 0.0.0.0 u1.img.mobile.sina.cn
-0.0.0.0 ads.juicyads.com
 0.0.0.0 vs8.gzcu.u3.ucweb.com
 0.0.0.0 x.infzm.com
 0.0.0.0 growingio.com
@@ -2963,7 +2960,6 @@
 0.0.0.0 ad.api.3g.tudou.com
 0.0.0.0 8b6fxa.viqiyi.admaster.com.cn
 0.0.0.0 stream.snssdk.com
-0.0.0.0 adserver-us.adtech.advertising.com
 0.0.0.0 x.jd.com
 0.0.0.0 mqqadr.reader.qq.com
 0.0.0.0 vs2.gzcu.u3.ucweb.com
@@ -3624,7 +3620,6 @@
 0.0.0.0 impservice.dictapp.youdao.com
 0.0.0.0 counter.marketgid.com
 0.0.0.0 d.kugou.com
-0.0.0.0 admedia.com
 0.0.0.0 o.if.qidian.com
 0.0.0.0 t1n.cn
 0.0.0.0 api.e.mi.com
@@ -3911,7 +3906,6 @@
 0.0.0.0 v.heygugu.com
 0.0.0.0 c.f1zd.com
 0.0.0.0 baiducom.bj.bcebos.com
-0.0.0.0 ctxtad.tribalfusion.com
 0.0.0.0 d31qbv1cthcecs.cloudfront.net
 0.0.0.0 pic.bloggerads.net
 0.0.0.0 ib.snssdk.com.edgekey.net
@@ -3948,7 +3942,6 @@
 0.0.0.0 s.vaedan.top
 0.0.0.0 sit.pagechoice.net
 0.0.0.0 toruk.tanx.com
-0.0.0.0 adserver.yahoo.com
 0.0.0.0 bdlm.120askimages.com
 0.0.0.0 ad.player.baidu.com
 0.0.0.0 www.9948000.com
@@ -4094,7 +4087,6 @@
 0.0.0.0 tracker.tgbus.com
 0.0.0.0 rescn.u3.ucweb.com
 0.0.0.0 count.game.pps.tv
-0.0.0.0 ads.admarvel.com
 0.0.0.0 count.mail.163.com
 0.0.0.0 tjlog.easou.com
 0.0.0.0 m.data.mob.com
@@ -4160,7 +4152,6 @@
 0.0.0.0 mlb.did.ijinshan.com
 0.0.0.0 btn.onlylady.com
 0.0.0.0 titan01.babytree.com
-0.0.0.0 ads.yahoo.com
 0.0.0.0 b17.wenjutv.com
 0.0.0.0 e.xkqpco.com.com
 0.0.0.0 images.tyyjzs.cn
@@ -4906,7 +4897,6 @@
 0.0.0.0 guce.advertising.com
 0.0.0.0 cpro.zol.com.cn
 0.0.0.0 img.ferlie.net
-0.0.0.0 a.baidu.com
 0.0.0.0 cee1.iteye.com
 0.0.0.0 slides.discovery.tom.com
 0.0.0.0 e.fcunq.com
@@ -5532,7 +5522,6 @@
 0.0.0.0 ssp.4hw.com.cn
 0.0.0.0 adver.qq.com
 0.0.0.0 v3.cnzz.com
-0.0.0.0 b.am15.net
 0.0.0.0 mobile.dreport.meituan.net
 0.0.0.0 1.xilu.com
 0.0.0.0 staging-ads.flurry.com
@@ -6132,7 +6121,6 @@
 0.0.0.0 fpb.docin.com
 0.0.0.0 config.mobisage.cn
 0.0.0.0 zs5.cnzz.com
-0.0.0.0 adserver.adtechus.com
 0.0.0.0 intf.cnzz.com
 0.0.0.0 cdnonetag-onead.cdn.hinet.net
 0.0.0.0 ad.unimhk.com
@@ -6840,7 +6828,6 @@
 0.0.0.0 op00w.baiyangzs.com
 0.0.0.0 c.gj.qq.com
 0.0.0.0 log.xiaozuowen.net
-0.0.0.0 c.silvinst.com
 0.0.0.0 adsfs.oppomobile.com
 0.0.0.0 adsys.sinovision.net
 0.0.0.0 c41.clicki.cn
@@ -6951,7 +6938,6 @@
 0.0.0.0 pv.xcar.com.cn
 0.0.0.0 www.kejet.com
 0.0.0.0 www.dianomi.com
-0.0.0.0 a.adroll.com
 0.0.0.0 910weixin.com
 0.0.0.0 images.enet.com.cn
 0.0.0.0 cdn.atwola.com
@@ -7090,7 +7076,6 @@
 0.0.0.0 publish-pic-cpu.baidu.com
 0.0.0.0 tracker.taboola.com
 0.0.0.0 www.wenxuemi6.com
-0.0.0.0 ads.ad4game.com
 0.0.0.0 kz.admaster.com.cn
 0.0.0.0 msg.shouji.360.cn
 0.0.0.0 strip.alicdn.com
@@ -7141,7 +7126,6 @@
 0.0.0.0 a-cn.duoyi.com
 0.0.0.0 ssdk.adkmob.com
 0.0.0.0 s.17173cdn.com
-0.0.0.0 ads2.contentabc.com
 0.0.0.0 www.jiq336.com
 0.0.0.0 qianclick.baidu.com
 0.0.0.0 xn--wxtr9fwyxk9c.top
@@ -7184,10 +7168,8 @@
 0.0.0.0 ad.winrar.com.cn
 0.0.0.0 v.tf.360.cn
 0.0.0.0 s89.cnzz.com
-0.0.0.0 ads.mp.mydas.mobi
 0.0.0.0 m.emgwq.com
 0.0.0.0 secure-yt.imrworldwide.com
-0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 t.channeladvisor.com
 0.0.0.0 mp.sohu.com
 0.0.0.0 ads.feelingtouch.com
@@ -8108,7 +8090,6 @@
 0.0.0.0 img1.pszyzxh.org
 0.0.0.0 rwq.youle55.com
 0.0.0.0 wisepush.video.baidu.com
-0.0.0.0 adserver.juicyads.com
 0.0.0.0 activity.tuifish.com
 0.0.0.0 803.tianya.cn
 0.0.0.0 sfk.t58b.com
@@ -8278,7 +8259,6 @@
 0.0.0.0 ad2.bloggerads.net
 0.0.0.0 license.lumion3d.net
 0.0.0.0 playinfo.gomlab.com
-0.0.0.0 c.l.qq.com
 0.0.0.0 hzs9.cnzz.com
 0.0.0.0 px.owneriq.net
 0.0.0.0 recv-vd.gridsumdissector.cn
@@ -8441,7 +8421,6 @@
 0.0.0.0 business.inveno.com
 0.0.0.0 p.appjiagu.com
 0.0.0.0 p.ssp.qq.com
-0.0.0.0 ads.trafficjunky.net
 0.0.0.0 js.sanwen.net
 0.0.0.0 smucdn.com
 0.0.0.0 a.beilamusi.com
@@ -8696,7 +8675,6 @@
 0.0.0.0 debug.mssp.adunite.com
 0.0.0.0 offline-adv.oray.com
 0.0.0.0 temai.m.taobao.com
-0.0.0.0 an.yandex.ru
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 p.lu.sogou.com
 0.0.0.0 stats.cn.ronghub.com
@@ -9103,6 +9081,7 @@
 0.0.0.0 nmcommancomedia.112.2o7.net
 0.0.0.0 ads.tmcs.net
 0.0.0.0 smibs.112.2o7.net
+0.0.0.0 ads.mopub.com
 0.0.0.0 lap-click.tr.line.me
 0.0.0.0 microsoft-cnd.com
 0.0.0.0 websiteeco.com
@@ -9299,6 +9278,7 @@
 0.0.0.0 bidclix.net
 0.0.0.0 ox-d.hypeads.org
 0.0.0.0 ask-gps.ru
+0.0.0.0 ads.nexage.com
 0.0.0.0 ads.catholic.org
 0.0.0.0 www.cookoven.com
 0.0.0.0 c.ie.msn.com
@@ -9467,6 +9447,7 @@
 0.0.0.0 prilosec.1.p2l.info
 0.0.0.0 auxin-box.com
 0.0.0.0 ads.gorillanation.com
+0.0.0.0 ads.juicyads.com
 0.0.0.0 van-city-sign-on.com
 0.0.0.0 oascentral.dailybreeze.com
 0.0.0.0 www.aeqs.com
@@ -10678,6 +10659,7 @@
 0.0.0.0 oascentral.washtimes.com
 0.0.0.0 nyttechnology.112.2o7.net
 0.0.0.0 aolsvc.122.2o7.net
+0.0.0.0 ads.admarvel.com
 0.0.0.0 photos8.pop6.com
 0.0.0.0 www.apogara.plus.com
 0.0.0.0 dra.amazon-adsystem.com
@@ -10742,6 +10724,7 @@
 0.0.0.0 sajour.fr
 0.0.0.0 ws03.home.sapo.pt
 0.0.0.0 consumerspanel.frge.io
+0.0.0.0 ads.yahoo.com
 0.0.0.0 www8.counter.bloke.com
 0.0.0.0 wahoha.com
 0.0.0.0 data.murdoog.com
@@ -12693,6 +12676,7 @@
 0.0.0.0 www12.glam.com
 0.0.0.0 col.mobileads.msn.com
 0.0.0.0 dc43.s290.meetrics.net
+0.0.0.0 adserver.adtechus.com
 0.0.0.0 ads.adworldnetwork.com
 0.0.0.0 apac.rel.msn.com
 0.0.0.0 gigaonclick.com
@@ -13484,6 +13468,7 @@
 0.0.0.0 umgpjdlllhl.ru
 0.0.0.0 www.itrackerpro.com
 0.0.0.0 pmelon.com
+0.0.0.0 a.adroll.com
 0.0.0.0 www.nedstat.com
 0.0.0.0 cadsans.com
 0.0.0.0 adserv.quality-channel.de
@@ -13623,6 +13608,7 @@
 0.0.0.0 www.probusinesshub.com
 0.0.0.0 redherring.ngadcenter.net
 0.0.0.0 lrt7a.coldcertainchannel.com
+0.0.0.0 ads.ad4game.com
 0.0.0.0 ishinomakicatering.web.fc2.com
 0.0.0.0 avndrealouer.fr
 0.0.0.0 zeroredirect2.com
@@ -13672,6 +13658,7 @@
 0.0.0.0 www.clickspring.net	#used by a spyware product called PurityScan
 0.0.0.0 www.homewares.org
 0.0.0.0 tracker.mattel.com
+0.0.0.0 ads2.contentabc.com
 0.0.0.0 dailynewstonight.com
 0.0.0.0 newlovez3.co
 0.0.0.0 www.obesitycheck.com
@@ -13726,6 +13713,7 @@
 0.0.0.0 www.russian-sex.com
 0.0.0.0 www.diperformancetransmissions.com
 0.0.0.0 www.gmads.net
+0.0.0.0 adspaces.ero-advertising.com
 0.0.0.0 click.maaxmarket.com
 0.0.0.0 ads.shovtvnet.com
 0.0.0.0 ads51.console.adtarget.com.tr
@@ -14810,6 +14798,7 @@
 0.0.0.0 ads.specificclick.com
 0.0.0.0 email.positionly.com
 0.0.0.0 www.grabbit-rabbit.com
+0.0.0.0 c.l.qq.com
 0.0.0.0 f18085.privacy4browsers.com
 0.0.0.0 www.briskappmu.name
 0.0.0.0 www25.glam.com
@@ -14954,6 +14943,7 @@
 0.0.0.0 affiliate.mlntracker.com
 0.0.0.0 w137.hitbox.com
 0.0.0.0 clownsong.com
+0.0.0.0 ads.trafficjunky.net
 0.0.0.0 moodoo.com.cn
 0.0.0.0 tps31.doubleverify.com
 0.0.0.0 this.content.served.by.adshuffle.com
@@ -15148,6 +15138,7 @@
 0.0.0.0 benefitsorganic.com
 0.0.0.0 ad.prv.pl
 0.0.0.0 ccieurope.fr
+0.0.0.0 an.yandex.ru
 0.0.0.0 ad.fr.doubleclick.net
 0.0.0.0 office.officenet.co.kr
 0.0.0.0 media7.popmarker.com
@@ -15984,6 +15975,7 @@
 0.0.0.0 svd2.adtlgc.com
 0.0.0.0 enerweb.oewabox.at
 0.0.0.0 rapid-glade-cde8.asoumare042024.workers.dev
+0.0.0.0 adserver-us.adtech.advertising.com
 0.0.0.0 fuzzy-afternoon.surge.sh
 0.0.0.0 sanbuzs.com
 0.0.0.0 www.cydoor.com
@@ -16666,6 +16658,7 @@
 0.0.0.0 caisse-apargne.fr
 0.0.0.0 advert-time.com
 0.0.0.0 track.enviodemails.com
+0.0.0.0 admedia.com
 0.0.0.0 www.fripta.com
 0.0.0.0 f11098.privacy4browsers.com
 0.0.0.0 beauty.finaltips.com
@@ -16958,6 +16951,7 @@
 0.0.0.0 windows-cnd-update.com
 0.0.0.0 elyses.fr
 0.0.0.0 pool.distilled.ie
+0.0.0.0 ctxtad.tribalfusion.com
 0.0.0.0 fashion-online.net
 0.0.0.0 wfflxx.com
 0.0.0.0 ad.adnetwork.com.br
@@ -17000,6 +16994,7 @@
 0.0.0.0 ads.adsrvmedia.com
 0.0.0.0 bestwatersystems.net
 0.0.0.0 rtb19.adscience.nl
+0.0.0.0 adserver.yahoo.com
 0.0.0.0 espub.fr
 0.0.0.0 games.superappbox.com
 0.0.0.0 www.wrestlewebnews.com
@@ -17949,6 +17944,7 @@
 0.0.0.0 syngeta.fr
 0.0.0.0 js.hsleadflows.net
 0.0.0.0 www.bitmedia.io
+0.0.0.0 a.baidu.com
 0.0.0.0 www.magento-analytics.com
 0.0.0.0 www.ndbsoft.be
 0.0.0.0 last-chainleash.net
@@ -18581,6 +18577,7 @@
 0.0.0.0 hirturi.blogspot.hu
 0.0.0.0 webcounter.com
 0.0.0.0 ws06.home.sapo.pt
+0.0.0.0 b.am15.net
 0.0.0.0 rtl-most.blogspot.hu
 0.0.0.0 spinbox.techtracker.com
 0.0.0.0 www.ontheweb.com
@@ -19787,6 +19784,7 @@
 0.0.0.0 stat.netmonitor.fi
 0.0.0.0 gpaper184.112.2o7.net
 0.0.0.0 adserver.archant.co.uk
+0.0.0.0 c.silvinst.com
 0.0.0.0 www.counter11.sextracker.be
 0.0.0.0 ads146.console.adtarget.com.tr
 0.0.0.0 vitalitymax.1.p2l.info
@@ -20095,6 +20093,7 @@
 0.0.0.0 www.kolks.nl
 0.0.0.0 app3.letmacwork.world
 0.0.0.0 0.lift.openhorse.me
+0.0.0.0 ads.mp.mydas.mobi
 0.0.0.0 toprxshopplace.com
 0.0.0.0 www.brghterimagelab.com
 0.0.0.0 pexkr.comfortykive.xyz
@@ -20956,6 +20955,7 @@
 0.0.0.0 media-angel.de
 0.0.0.0 webkurchatov.ru
 0.0.0.0 www.mycitycue.com
+0.0.0.0 adserver.juicyads.com
 0.0.0.0 c0.adalyser.com
 0.0.0.0 www.supportwindowlane.uk
 0.0.0.0 twoje-nagrody.pl
@@ -30884,7 +30884,6 @@
 127.0.0.1 files.jb51.net
 127.0.0.1 www.495495.com
 127.0.0.1 haixiutv.com
-127.0.0.1 star.86uk.com
 127.0.0.1 fans.91p20.space
 127.0.0.1 www.pj39330.com
 127.0.0.1 dl.2345.com
@@ -30941,7 +30940,6 @@
 127.0.0.1 huodong.mobilem.360.cn
 127.0.0.1 pt.trafficjunky.net
 127.0.0.1 sync.shinobi.jp
-148.135.121.172 mb3admin.com
 0.0.0.0 perfumella.pl
 0.0.0.0 zygiqyowire.autos
 0.0.0.0 valorialys.click
@@ -33978,6 +33976,7 @@
 0.0.0.0 www.spinni.shop
 0.0.0.0 www.bajkowewnetrza.pl
 0.0.0.0 croppsale.shop
+0.0.0.0 www.meritoship.digital
 0.0.0.0 analyzer55.fc2.com
 0.0.0.0 www.truly3-amet6.cfd
 0.0.0.0 tracking.appwifi.com
@@ -34655,6 +34654,7 @@
 0.0.0.0 istracrapo.casa
 0.0.0.0 scripts.host.bannerflow.com
 0.0.0.0 www.truly2-illum61.cfd
+0.0.0.0 bsrnvzt.bond
 0.0.0.0 www.touchlinegold.shop
 0.0.0.0 www.littleblock.shop
 0.0.0.0 ehow.us.intellitxt.com
@@ -37911,6 +37911,7 @@
 0.0.0.0 www.wysistat.com
 0.0.0.0 d.us.criteo.com
 0.0.0.0 www.nourevalise-ai.org
+0.0.0.0 kryptoportal.pl
 0.0.0.0 www.pl26.landovn.com
 0.0.0.0 www.aurelia-matrix-gpt.com
 0.0.0.0 www.dhlagaqiu.top
@@ -40291,6 +40292,7 @@
 0.0.0.0 www.632156.eu.cc
 0.0.0.0 nullyptoaiapp.com
 0.0.0.0 dincverimdenim.org
+0.0.0.0 solaraaitrade.live
 0.0.0.0 om.lonelyplanet.com
 0.0.0.0 www.pobierzpliki.pl
 0.0.0.0 www.harborvale.net
@@ -41997,6 +41999,7 @@
 0.0.0.0 ruddle-duffel.shop
 0.0.0.0 sovieignor.casa
 0.0.0.0 asq.r77vh0.pw
+0.0.0.0 returnavitysolution.click
 0.0.0.0 www.daua.ero-advertising.com
 0.0.0.0 ongaurd.com
 0.0.0.0 www.swetlyengine-click.pages.dev
@@ -42519,6 +42522,7 @@
 0.0.0.0 www.skjold-verdivik.com
 0.0.0.0 veloxalerox.live
 0.0.0.0 auriveo-finance.org
+0.0.0.0 yvxjsixn.eu
 0.0.0.0 scricporte.casa
 0.0.0.0 www.paypay-pl10.web.id
 0.0.0.0 dopesnow-sale.store
@@ -45170,6 +45174,7 @@
 0.0.0.0 www.skinsworkshop.com
 0.0.0.0 track.dws.com
 0.0.0.0 lydiaaisolution.shop
+0.0.0.0 kvantrentora-ai.com
 0.0.0.0 stats.libresse.no
 0.0.0.0 imp9.bidgear.com
 0.0.0.0 apteka-antykoncepcja.pl
@@ -63833,6 +63838,7 @@
 0.0.0.0 kingsway-trust.net
 0.0.0.0 root20system20macosxdriver.serveusers.com
 0.0.0.0 www.amazefi.com
+0.0.0.0 www.zkotami.pl
 0.0.0.0 qc.ultraviewer.net
 0.0.0.0 olx.paypay-pl8.my.id
 0.0.0.0 www.truly4-tenetur96.cfd
@@ -66079,6 +66085,7 @@
 0.0.0.0 img.parked.ru #[Parking Service]
 0.0.0.0 magnetise.io
 0.0.0.0 www.renditanzia.shop
+0.0.0.0 loyal-rendvasance.com
 0.0.0.0 oewa.at
 0.0.0.0 dnlvilh.sbs
 0.0.0.0 bestoffers.activeshopper.com
@@ -66678,6 +66685,7 @@
 0.0.0.0 www.solid-borgenikken.pro
 0.0.0.0 www.cume-prosperalvo.com
 0.0.0.0 fundalitengs.digital
+0.0.0.0 quietgrovedepot.shop
 0.0.0.0 khoilocvuong.digital
 0.0.0.0 analytics.hotelclub.com
 0.0.0.0 aldistore.trenunexus.shop
@@ -72493,6 +72501,7 @@
 0.0.0.0 rlog.9gag.com
 0.0.0.0 www.1001movies.com
 0.0.0.0 cordexgptengine.digital
+0.0.0.0 deft-swaphaldine.live
 0.0.0.0 en.likefever.org # Facebook trojan
 0.0.0.0 as.sp.impact-ad.jp
 0.0.0.0 the-calderavisionai.com
@@ -78000,6 +78009,7 @@
 0.0.0.0 www.pnif.cloud
 0.0.0.0 www.truly1-adipisci84.cfd
 0.0.0.0 app-icons.apptentive.com
+0.0.0.0 hotapi-va.isnssdk.com
 0.0.0.0 pylorsoffr.casa
 0.0.0.0 interia-auth.neocities.org
 0.0.0.0 scufferpolskas.com
@@ -91345,6 +91355,7 @@
 0.0.0.0 www.facebook-zamowienia.company.site
 0.0.0.0 petririmod.casa
 0.0.0.0 blogroll.livedoor.net
+0.0.0.0 www.302br.net
 0.0.0.0 fidelisinviona.live
 0.0.0.0 www.afflaassev.casa
 0.0.0.0 www.clartefincore-system.pro
@@ -91722,6 +91733,7 @@
 0.0.0.0 www.pharerendoline.pro
 0.0.0.0 counters.auctiva.com # tracking by
 0.0.0.0 wealthorex-cz.net
+0.0.0.0 oferta90382.click
 0.0.0.0 www.valutorre.co
 0.0.0.0 clit.sextracker.com
 0.0.0.0 mobad.ijinshan.com
@@ -97922,6 +97934,7 @@
 0.0.0.0 www.fd66go.noravelixtra.online
 0.0.0.0 beacon.ztgame.com
 0.0.0.0 www.hotflix-32.org
+0.0.0.0 baykar-devlet-destekli-projesi.sbs
 0.0.0.0 a-c-engine.com
 0.0.0.0 www.ricomnonca.casa
 0.0.0.0 nontrargui.casa
@@ -103119,3 +103132,4 @@
 0.0.0.0 analytics.simplyhealth.co.uk
 0.0.0.0 6ped2nd3yp.com
 0.0.0.0 www.bruvendak.pro
+148.135.121.172 mb3admin.com
